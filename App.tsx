@@ -71,7 +71,7 @@ const MainMenu: React.FC<{ onSelectGame: () => void }> = ({ onSelectGame }) => {
         NEXUS
       </motion.h1>
       <p className="text-gray-400 mb-12">Hub de Minijuegos</p>
-      <p className="text-gray-400 mb-12">Hecho por walid y unicamente walid</p>
+      {/* <p className="text-gray-400 mb-12">Hecho por walid y unicamente walid</p> */}
 
       <div className="grid grid-cols-1 gap-6 w-full max-w-md">
         <motion.button
